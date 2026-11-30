@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "slug": "vindbaar-in-perplexity-gemini-copilot-mkb",
+      "title": "Vindbaar in Perplexity, Gemini en Copilot: zo doe je dat als MKB",
+      "date": "2026-11-30",
+      "cluster": "ai-zoekgedrag",
+      "image": "/assets/images/blog/vindbaar-in-perplexity-gemini-copilot-mkb.jpg"
+    },
+    {
       "slug": "ai-zoekmachine-optimalisatie-geciteerde-bron",
       "title": "AI-zoekmachines: word een geciteerde bron",
       "date": "2026-11-27",
