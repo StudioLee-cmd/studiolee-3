@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chatbot-script: 6 fouten in MKB-gesprekken | STUDIOLEE</title>
+  <link rel="shortcut icon" type="image/png" href="/assets/images/logos/favicon-sl.png" />
+  <link rel="stylesheet" href="/assets/libs/aos-master/dist/aos.css">
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+<meta name="cluster" content="chatbot">
+    <meta name="description" content="Zes fouten in het chatbot-script die bezoekers wegjagen, van dubbel vragen tot nooit de logs lezen, met per fout een herschreven voorbeeld voor je MKB-bedrijf.">
+  <link rel="canonical" href="https://www.studiolee.nl/blog/chatbot-script-fouten-mkb" />
+  <meta property="og:title" content="Chatbot-script: 6 fouten in MKB-gesprekken | STUDIOLEE" />
+  <meta property="og:description" content="Zes fouten in het chatbot-script die bezoekers wegjagen, van dubbel vragen tot nooit de logs lezen, met per fout een herschreven voorbeeld voor je MKB-bedrijf." />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:url" content="https://www.studiolee.nl/blog/chatbot-script-fouten-mkb" />
+  <meta property="og:image" content="https://www.studiolee.nl/assets/images/blog/chatbot-script-fouten-mkb.jpg" />
+    <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chatbot-script: 6 fouten in MKB-gesprekken | STUDIOLEE">
+  <meta name="twitter:description" content="Zes fouten in het chatbot-script die bezoekers wegjagen, van dubbel vragen tot nooit de logs lezen, met per fout een herschreven voorbeeld voor je MKB-bedrijf.">
+  <meta name="twitter:image" content="https://www.studiolee.nl/assets/images/blog/chatbot-script-fouten-mkb.jpg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/logos/apple-touch-icon.png">
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Chatbot-script: 6 fouten in MKB-gesprekken", "description": "Zes fouten in het chatbot-script die bezoekers wegjagen, van dubbel vragen tot nooit de logs lezen, met per fout een herschreven voorbeeld voor je MKB-bedrijf.", "url": "https://www.studiolee.nl/blog/chatbot-script-fouten-mkb", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "image": "https://www.studiolee.nl/assets/images/blog/chatbot-script-fouten-mkb.jpg", "author": {"@type": "Person", "name": "Tim van der Lee", "url": "https://nl.linkedin.com/in/tim-van-der-lee-86118917b"}, "publisher": {"@type": "Organization", "name": "STUDIOLEE", "url": "https://www.studiolee.nl", "logo": {"@type": "ImageObject", "url": "https://www.studiolee.nl/assets/images/logos/studiolee-logo.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.studiolee.nl/blog/chatbot-script-fouten-mkb"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.studiolee.nl/"}, {"@type": "ListItem", "position": 2, "name": "Kennisbank", "item": "https://www.studiolee.nl/blog"}, {"@type": "ListItem", "position": 3, "name": "Chatbot-script: 6 fouten in MKB-gesprekken", "item": "https://www.studiolee.nl/blog/chatbot-script-fouten-mkb"}]}</script>
+</head>
+<body>
+<header class="header border-4 border-dark border-top position-fixed start-0 top-0 w-100">
+    <div class="container">
+      <div class="header-wrapper d-flex align-items-center justify-content-between">
+        <div class="logo">
+          <a href="/" class="logo-white">
+            <img src="/assets/images/logos/logo-badge2.webp" alt="STUDIOLEE logo" class="img-fluid" style="max-height: 120px;">
+          </a>
+          <a href="/" class="logo-dark">
+            <img src="/assets/images/logos/logo-badge2.webp" alt="STUDIOLEE logo" class="img-fluid" style="max-height: 120px;">
+          </a>
+        </div>
+        <div class="d-flex align-items-center gap-4">
+
+          <div class="menu-toggle-wrap">
+            <button class="hamburger-btn" aria-label="Menu" onclick="this.classList.toggle('is-open');document.getElementById('slideMenu').classList.toggle('is-open');" >
+              <div class="bar-wrap"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+            </button>
+            <nav class="menu-dropdown" id="slideMenu">
+              <div class="d-flex flex-column gap-6">
+                <!-- menu header removed -->
+                <div class="d-flex flex-column gap-3">
+                  <ul class="header-menu list-unstyled mb-0 d-flex flex-column gap-2">
+                    <li class="header-item">
+                      <a href="/" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:home-angle-bold-duotone"></iconify-icon></span>Home</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/ai-marketing-bureau" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:rocket-2-bold-duotone"></iconify-icon></span>AI Marketing Bureau</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/chatbot" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:chat-round-dots-bold-duotone"></iconify-icon></span>AI Chatbot</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/voice-ai" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:phone-calling-rounded-bold-duotone"></iconify-icon></span>AI Telefonist</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/seo" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:magnifer-zoom-in-bold-duotone"></iconify-icon></span>SEO &amp; Vindbaarheid</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/linkbuilding" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:link-bold-duotone"></iconify-icon></span>Linkbuilding</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/social-media" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:share-circle-bold-duotone"></iconify-icon></span>Social Media</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/reviews" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:star-shine-bold-duotone"></iconify-icon></span>Review Management</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/marketing-uitbesteden" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:chart-2-bold-duotone"></iconify-icon></span>Marketing uitbesteden</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/automations" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:settings-minimalistic-bold-duotone"></iconify-icon></span>Automatisering</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/crm" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:users-group-rounded-bold-duotone"></iconify-icon></span>CRM</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/herinneringen" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:bell-bing-bold-duotone"></iconify-icon></span>Herinneringen</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/dashboard" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:monitor-bold-duotone"></iconify-icon></span>Dashboard</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/tarieven" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:wallet-money-bold-duotone"></iconify-icon></span>Tarieven</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/free-trial" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:document-medicine-bold-duotone"></iconify-icon></span>Start Nu</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/website-laten-maken" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:global-bold-duotone"></iconify-icon></span>Website laten maken</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/blog" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:notebook-bold-duotone"></iconify-icon></span>Blog</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="/portfolio" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><span class="menu-icon-circle"><iconify-icon icon="solar:gallery-wide-bold-duotone"></iconify-icon></span>Portfolio</a>
+                    </li>
+                  </ul>
+                  <div class="hstack gap-3">
+                    <a href="https://cal.com/studiolee" rel="nofollow" target="_blank"
+                      class="btn btn-primary text-dark fw-bold fs-6 px-3 py-3 w-100 hstack justify-content-center cta-shine rounded-pill">Plan Een Gratis Gesprek</a>
+                  </div>
+                </div>
+                <div>
+                  <a class="text-dark" href="tel:+3197010223669">+31 970 102 23669</a>
+                  <a class="fs-8 text-dark fw-bold" href="mailto:tim@studiolee.nl">tim@studiolee.nl</a>
+                </div>
+              </div>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-wrapper overflow-hidden">
+<section class="banner-section banner-inner-section position-relative overflow-hidden d-flex align-items-end"
+  style="background-image: url(/assets/images/blog/chatbot-script-fouten-mkb.jpg); background-position: left bottom; padding-bottom: max(3rem, 8vw); background-size: cover;"><span data-ai-beeld style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Achtergrondbeeld (AI-beeld)</span>
+  <div class="container">
+    <div class="d-flex flex-column gap-4 pb-5 pb-xl-10 position-relative z-1">
+      <nav aria-label="Breadcrumb" class="breadcrumb-nav mb-4">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li class="active" aria-current="page">Chatbot-script: 6 fouten in MKB-gesprekken</li>
+        </ol>
+      </nav>
+      <div class="blog-meta-bar">
+        <a href="/blog/author/tim-van-der-lee">Tim van der Lee</a>
+        <span class="separator"></span>
+        <span><span class="date-label">Geschreven:</span> 2 december 2026</span>
+        <span class="separator"></span>
+        <span><span class="date-label">Bijgewerkt:</span> 2 december 2026</span>
+      </div>
+      <div>
+        <h1 class="mb-0 fs-15 text-white lh-1">Chatbot-script: 6 fouten in MKB-gesprekken</h1>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="blog-detail py-4 py-lg-5">
+  <div class="container">
+    <div class="d-flex flex-column gap-4">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 col-xl-8 mx-auto">
+          <div>
+<p class="fs-5 mb-4">Een chatbot op je website kan in een week tientallen klantvragen opvangen. Maar het chatbot-script, de manier waarop het gesprek is opgebouwd, bepaalt of die gesprekken eindigen in een aanvraag of in een weggeklikt venster. De meeste fouten zitten niet in de techniek. Ze zitten in het gesprek zelf: de bot vraagt dingen die hij al weet, laat de klant niet los of draait om de prijs heen.</p>
+
+<p class="fs-5 mb-4">Het gaat hier niet over welke functies een chatbot moet hebben, dat lees je in <a href="/blog/wat-moet-mkb-chatbot-kunnen" class="text-primary">wat een MKB-chatbot moet kunnen</a>. Het gaat over het gesprek. Wil je eerst zien hoe een goed ingerichte <a href="/chatbot" class="text-primary">AI-chatbot</a> eruitziet, kijk dan op onze chatbotpagina.</p>
+
+<h3 class="mt-5 mb-3 fs-8">In het kort</h3>
+
+<ul class="fs-5 mb-4">
+  <li>Een chatbot-script is het gespreksontwerp: welke vragen de bot stelt, in welke volgorde en wat hij doet als het misloopt.</li>
+  <li>De 6 fouten: dubbel vragen, geen uitweg, te veel keuzes, geen prijsantwoord, te veel beloven en nooit de gesprekken teruglezen.</li>
+  <li>Elke fout is te herkennen aan een vast patroon in je gesprekslogs.</li>
+  <li>Je herstelt de meeste fouten in een middag, zonder nieuwe software.</li>
+</ul>
+
+<h2 class="mt-5 mb-3 fs-8">Waarom het script belangrijker is dan de techniek</h2>
+
+<p class="fs-5 mb-4">Moderne chatbots begrijpen gewone taal goed. Toch haken bezoekers af. Dat komt bijna altijd door het ontwerp van het gesprek: de bot weet niet wat hij moet doen met een vraag buiten zijn pad, of hij stelt vragen in een volgorde die voor de klant onlogisch voelt.</p>
+
+<p class="fs-5 mb-4">Vergelijk het met een medewerker aan de telefoon. Iemand die alles weet maar steeds dezelfde vraag stelt, ergert je meer dan iemand die weinig weet maar je snel doorverbindt. Een chatbot werkt net zo. Het script is de opleiding die je die medewerker geeft.</p>
+
+<p class="fs-5 mb-4">Een goed script heeft 4 onderdelen:</p>
+
+<ol class="fs-5 mb-4">
+  <li>Een opening die zegt wat de bot kan en dat het een bot is.</li>
+  <li>Een korte route naar de meest gestelde vragen.</li>
+  <li>Een vaste uitweg naar een mens.</li>
+  <li>Een afsluiting met een duidelijke volgende stap, zoals een afspraak of offerte.</li>
+</ol>
+
+<p class="fs-5 mb-4">Ontbreekt één van die vier, dan zie je dat terug in de fouten hieronder.</p>
+
+<h2 class="mt-5 mb-3 fs-8">Fout 1: de bot vraagt wat 'ie al weet</h2>
+
+<p class="fs-5 mb-4">De klant typt: "Ik wil een afspraak maken voor een APK voor mijn Golf." De bot antwoordt: "Waarmee kan ik je helpen? Kies uit: onderhoud, APK, reparatie." De klant heeft het al gezegd, en moet het nu opnieuw kiezen.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Waarom het misgaat</h3>
+
+<p class="fs-5 mb-4">Het script volgt een vast stroomschema in plaats van te luisteren. De eerste vraag wordt altijd gesteld, wat de klant ook typt.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Zo herschrijf je het</h3>
+
+<p class="fs-5 mb-4">Laat de bot eerst uit de eerste zin halen wat er al staat: dienst, merk, plaats, datum. Vraag daarna alleen wat ontbreekt. Voorbeeld van een betere reactie:</p>
+
+<p class="fs-5 mb-4">&gt; "Prima, een APK voor je Golf. Welke dag komt het je uit? Ik zie deze week nog plek op dinsdag en donderdag."</p>
+
+<p class="fs-5 mb-4">Ook bij terugkerende klanten geldt dit. Weet je systeem het telefoonnummer al uit een eerder gesprek, vraag er dan niet opnieuw om. Een koppeling met je <a href="/crm" class="text-primary">CRM</a> zorgt dat de bot weet wie er aan de lijn is.</p>
+
+<h2 class="mt-5 mb-3 fs-8">Fout 2: geen enkele uitweg uit de flow</h2>
+
+<div class="my-4"><img src="/assets/images/blog/chatbot-script-fouten-mkb-2.jpg" alt="Fout 2: geen enkele uitweg uit de flow (AI-beeld)" class="img-fluid rounded-3"></div>
+
+<p class="fs-5 mb-4">De klant heeft een vraag die niet in het script staat, bijvoorbeeld over een klacht of een bijzondere situatie. De bot herhaalt drie keer "Sorry, dat begrijp ik niet. Kies een van de opties hieronder." De klant sluit het venster en belt je concurrent.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Waarom het misgaat</h3>
+
+<p class="fs-5 mb-4">Het script heeft geen pad voor "ik weet het niet". Elke onbekende vraag eindigt in een lus.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Zo herschrijf je het</h3>
+
+<p class="fs-5 mb-4">Bouw drie vaste uitwegen in:</p>
+
+<ol class="fs-5 mb-4">
+  <li>Na 2 keer niet begrijpen biedt de bot zelf een mens aan.</li>
+  <li>Het woord "medewerker", "mens" of "bellen" opent altijd direct die route.</li>
+  <li>Buiten kantooruren laat de bot een terugbelverzoek achter met naam, nummer en een korte omschrijving.</li>
+</ol>
+
+<p class="fs-5 mb-4">Een mooie bijkomstigheid: de Europese AI-verordening vraagt al dat mensen weten dat ze met een AI-systeem praten. Zeg het dus gewoon in de opening, en bied meteen de mens aan als alternatief. Klanten vinden een bot geen probleem, zolang ze weten dat ze eruit kunnen.</p>
+
+<h2 class="mt-5 mb-3 fs-8">Fout 3: te veel keuzes tegelijk</h2>
+
+<p class="fs-5 mb-4">De bot opent met 9 knoppen: "Offerte, Afspraak, Openingstijden, Prijzen, Vacatures, Klacht, Retour, Over ons, Anders." De klant leest ze niet eens en typt zelf iets, of vertrekt.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Waarom het misgaat</h3>
+
+<p class="fs-5 mb-4">Het script is opgebouwd vanuit het menu van de website in plaats van vanuit de vragen van klanten. Alles wat op de site staat, staat ook in de bot.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Zo herschrijf je het</h3>
+
+<p class="fs-5 mb-4">Kijk in je logs welke 3 vragen samen het grootste deel van de gesprekken vormen. Zet alleen die als knop, plus een open invoerveld. Een voorbeeld voor een fysiotherapiepraktijk:</p>
+
+<div class="table-responsive my-4">
+<table class="table" style="background:#f5f5f5;color:#1a1a1a">
+  <thead>
+    <tr style="background:#1F2A2E;color:#ffffff">
+      <th scope="col">Knop</th>
+      <th scope="col">Wat er dan gebeurt</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Afspraak maken</td><td>Beschikbare tijden tonen</td></tr>
+    <tr><td>Vergoeding checken</td><td>Vraag naar verzekeraar</td></tr>
+    <tr><td>Iets anders vragen</td><td>Open vraag stellen</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p class="fs-5 mb-4">Drie knoppen en een tekstveld zijn genoeg. Wil iemand iets anders, dan typt hij dat zelf, en een goede bot begrijpt het.</p>
+
+<h2 class="mt-5 mb-3 fs-8">Fout 4: geen antwoord op prijs</h2>
+
+<p class="fs-5 mb-4">De klant vraagt: "Wat kost een nieuwe groepenkast?" De bot zegt: "Prijzen verschillen per situatie. Laat je gegevens achter, dan nemen we contact op." De klant voelt zich ontweken en laat niets achter.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Waarom het misgaat</h3>
+
+<p class="fs-5 mb-4">Veel ondernemers willen geen prijs noemen omdat elke klus anders is. Begrijpelijk, maar een bot die nooit een getal noemt, verliest juist de klanten die serieus aan het vergelijken zijn.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Zo herschrijf je het</h3>
+
+<p class="fs-5 mb-4">Geef een bandbreedte, zeg waar die van afhangt en bied daarna een volgende stap. Voorbeeld:</p>
+
+<p class="fs-5 mb-4">&gt; "De meeste groepenkasten die we vervangen vallen in een vaste prijsklasse, afhankelijk van het aantal groepen en of er een aardlekschakelaar bij moet. Op onze prijspagina zie je de bandbreedte. Zal ik een moment inplannen waarop een monteur langskomt voor een exacte prijs?"</p>
+
+<p class="fs-5 mb-4">Je hoeft in de bot geen exacte prijs te noemen. Verwijs naar een pagina waar je prijzen openlijk toont; waarom dat werkt, lees je in ons stuk over <a href="/blog/prijzen-op-website-tonen-mkb" class="text-primary">prijzen op je website tonen</a>.</p>
+
+<h2 class="mt-5 mb-3 fs-8">Fout 5: hij belooft wat je niet waarmaakt</h2>
+
+<p class="fs-5 mb-4">De bot zegt: "We zijn binnen een uur bij je!" of "Natuurlijk kan dat morgen." Maar je planning zit vol, en de klant hoort later dat het pas volgende week wordt. Nu heb je een boze klant in plaats van een gemiste.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Waarom het misgaat</h3>
+
+<p class="fs-5 mb-4">Het script is geschreven op een rustige dag, of de AI vult zelf vriendelijke beloftes in omdat niemand grenzen heeft gesteld.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Zo herschrijf je het</h3>
+
+<p class="fs-5 mb-4">Leg in het script vast wat de bot nooit mag beloven:</p>
+
+<ul class="fs-5 mb-4">
+  <li>Geen tijdstip zonder dat het uit je echte agenda komt.</li>
+  <li>Geen prijs die lager is dan je prijspagina.</li>
+  <li>Geen korting, geen uitzondering, geen "dat regelen we wel".</li>
+  <li>Geen medische, juridische of financiële conclusies.</li>
+</ul>
+
+<p class="fs-5 mb-4">Stel dat een klant vraagt of je morgen kunt komen. Een goede bot kijkt in de agenda en zegt eerlijk: "Morgen zit vol. Woensdag om 10:00 of donderdag om 14:00 kan wel. Welke past?" Dat is minder spannend, maar je houdt je woord.</p>
+
+<h2 class="mt-5 mb-3 fs-8">Fout 6: niemand leest de logs terug</h2>
+
+<p class="fs-5 mb-4">De chatbot staat al maanden live. Niemand heeft ooit gekeken welke gesprekken er gevoerd zijn. Ondertussen stellen klanten elke week dezelfde vraag waar de bot geen antwoord op heeft.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Waarom het misgaat</h3>
+
+<p class="fs-5 mb-4">Een chatbot voelt als iets dat je één keer instelt en dan vergeet. Maar elk gesprek is gratis klantonderzoek, en dat laat je liggen.</p>
+
+<h3 class="mt-5 mb-3 fs-8">Zo herschrijf je het</h3>
+
+<p class="fs-5 mb-4">Plan een vast moment in, bijvoorbeeld elke eerste maandag van de maand, en loop 20 gesprekken door met deze vragen:</p>
+
+<ol class="fs-5 mb-4">
+  <li>Welke vraag kwam het vaakst voor die de bot niet kon beantwoorden?</li>
+  <li>Waar haakten mensen af, en na welk bericht?</li>
+  <li>Welke antwoorden waren feitelijk fout of verouderd?</li>
+  <li>Hoe vaak werd om een mens gevraagd?</li>
+</ol>
+
+<p class="fs-5 mb-4">Pas na elke ronde 2 of 3 antwoorden aan. Na een paar maanden heb je een script dat precies de vragen van jouw klanten beantwoordt. Hoe je de bot daarnaast op je eigen informatie traint, staat in <a href="/blog/chatbot-trainen-op-eigen-data-4-manieren" class="text-primary">een chatbot trainen op eigen data</a>.</p>
+
+<h2 class="mt-5 mb-3 fs-8">Voorbeeld: hetzelfde gesprek, voor en na</h2>
+
+<p class="fs-5 mb-4">Neem een schildersbedrijf dat via de chatbot offerteaanvragen binnenhaalt. Zo liep een gesprek voordat het script werd herschreven:</p>
+
+<ol class="fs-5 mb-4">
+  <li>Bot: "Welkom! Kies een onderwerp." (8 knoppen)</li>
+  <li>Klant: "Ik wil mijn kozijnen laten schilderen in Zwolle."</li>
+  <li>Bot: "Waarmee kan ik je helpen? Kies: binnen, buiten, anders."</li>
+  <li>Klant: "Buiten. Wat kost dat ongeveer?"</li>
+  <li>Bot: "Prijzen verschillen. Laat je e-mailadres achter."</li>
+  <li>Klant sluit het venster.</li>
+</ol>
+
+<p class="fs-5 mb-4">En zo loopt hetzelfde gesprek na de 6 aanpassingen:</p>
+
+<ol class="fs-5 mb-4">
+  <li>Bot: "Hoi, ik ben de digitale assistent. Ik help je met een offerte, een afspraak of een vraag. Liever een mens? Typ 'medewerker'."</li>
+  <li>Klant: "Ik wil mijn kozijnen laten schilderen in Zwolle."</li>
+  <li>Bot: "Buitenschilderwerk aan kozijnen in Zwolle, helder. Hoeveel kozijnen zijn het ongeveer, en weet je of er houtrot in zit?"</li>
+  <li>Klant: "Een stuk of 8, geen houtrot denk ik. Wat kost dat?"</li>
+  <li>Bot: "Op onze prijspagina zie je de bandbreedte per kozijn. Voor een exacte prijs komt een schilder kijken. Past maandag of woensdag?"</li>
+  <li>Klant: "Woensdag." Bot: "Genoteerd. Je krijgt een bevestiging met de tijd."</li>
+</ol>
+
+<p class="fs-5 mb-4">Het verschil: de bot stelde 2 vragen in plaats van 3, gaf een eerlijk antwoord op de prijs en eindigde met een afspraak. De klant hoefde niets twee keer te zeggen.</p>
+
+<h2 class="mt-5 mb-3 fs-8">Een scriptcheck in 30 minuten</h2>
+
+<p class="fs-5 mb-4">Wil je weten hoe jouw chatbot ervoor staat? Doe deze test zelf, als klant:</p>
+
+<ol class="fs-5 mb-4">
+  <li>Stel een vraag waarin je dienst en plaats al noemt. Vraagt de bot het nog een keer? Dan heb je fout 1.</li>
+  <li>Typ "ik wil een mens spreken". Gebeurt er niets? Fout 2.</li>
+  <li>Tel de knoppen in de opening. Meer dan 4? Fout 3.</li>
+  <li>Vraag wat iets kost. Krijg je alleen een formulier? Fout 4.</li>
+  <li>Vraag of je morgen geholpen kunt worden. Zegt de bot ja zonder agenda? Fout 5.</li>
+  <li>Vraag jezelf af wanneer je voor het laatst de logs las. Langer dan een maand? Fout 6.</li>
+</ol>
+
+<p class="fs-5 mb-4">Scoor je 2 of meer fouten, begin dan bij fout 2. Een klant die niet weg kan, is de klant die je het snelst kwijtraakt.</p>
+
+<h2 class="mt-5 mb-3 fs-8">Wat een goed script oplevert</h2>
+
+<p class="fs-5 mb-4">Een goed gesprek eindigt met een concrete stap: een afspraak, een terugbelverzoek of een offerteaanvraag met de juiste gegevens. Voorbeeld: een installateur die zijn script herschrijft volgens deze 6 punten, krijgt aanvragen binnen met dienst, adres en voorkeursdag al ingevuld. Dat scheelt een belronde voordat de offerte de deur uit kan.</p>
+
+<p class="fs-5 mb-4">Daarnaast vang je vragen op die anders bij je <a href="/voice-ai" class="text-primary">AI-telefonist</a> of op je mobiel terechtkomen. Hoe chatbots leads opleveren, lees je verder in <a href="/blog/website-chatbots-leads-genereren" class="text-primary">website-chatbots die leads genereren</a>.</p>
+
+<h2 class="mt-5 mb-3 fs-8">Veelgestelde vragen</h2>
+
+<div class="faq-timeline mb-5">
+  <div class="faq-tl-item" onclick="this.classList.toggle('open')">
+    <div class="faq-tl-q">Hoe lang moet een chatbot-script zijn?</div>
+    <div class="faq-tl-a">Kort. De meeste goede scripts hebben 3 hoofdroutes, een uitweg naar een mens en een afsluiting. Alles daarbuiten handelt een AI-chatbot af met open antwoorden uit je eigen informatie.</div>
+  </div>
+  <div class="faq-tl-item" onclick="this.classList.toggle('open')">
+    <div class="faq-tl-q">Moet mijn chatbot zeggen dat hij een bot is?</div>
+    <div class="faq-tl-a">Ja. Het is eerlijk naar je klant en de AI-verordening vraagt het ook. Zeg het in de eerste zin, bijvoorbeeld: "Hoi, ik ben de digitale assistent van het bedrijf. Wil je liever een mens spreken, typ dan 'medewerker'."</div>
+  </div>
+  <div class="faq-tl-item" onclick="this.classList.toggle('open')">
+    <div class="faq-tl-q">Hoe vaak moet ik het script aanpassen?</div>
+    <div class="faq-tl-a">Lees elke maand een steekproef van 20 gesprekken en pas 2 of 3 antwoorden aan. Na een paar rondes worden de aanpassingen kleiner.</div>
+  </div>
+  <div class="faq-tl-item" onclick="this.classList.toggle('open')">
+    <div class="faq-tl-q">Kan een chatbot een offerte opstellen?</div>
+    <div class="faq-tl-a">Hij kan de gegevens verzamelen die je nodig hebt voor een offerte: dienst, maten, adres en voorkeursdatum. Het opstellen en versturen doe je zelf of via een <a href="/automations" class="text-primary">automatisering</a> die de gegevens doorzet.</div>
+  </div>
+  <div class="faq-tl-item" onclick="this.classList.toggle('open')">
+    <div class="faq-tl-q">Wat als klanten de bot gebruiken voor klachten?</div>
+    <div class="faq-tl-a">Geef klachten altijd een eigen route naar een mens. Een bot kan een klacht netjes noteren en bevestigen, maar het oplossen hoort bij een medewerker.</div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hoe lang moet een chatbot-script zijn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kort. De meeste goede scripts hebben 3 hoofdroutes, een uitweg naar een mens en een afsluiting. Alles daarbuiten handelt een AI-chatbot af met open antwoorden uit je eigen informatie."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Moet mijn chatbot zeggen dat hij een bot is?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Het is eerlijk naar je klant en de AI-verordening vraagt het ook. Zeg het in de eerste zin, bijvoorbeeld: \"Hoi, ik ben de digitale assistent van het bedrijf. Wil je liever een mens spreken, typ dan 'medewerker'.\""
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hoe vaak moet ik het script aanpassen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lees elke maand een steekproef van 20 gesprekken en pas 2 of 3 antwoorden aan. Na een paar rondes worden de aanpassingen kleiner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan een chatbot een offerte opstellen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hij kan de gegevens verzamelen die je nodig hebt voor een offerte: dienst, maten, adres en voorkeursdatum. Het opstellen en versturen doe je zelf of via een automatisering die de gegevens doorzet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wat als klanten de bot gebruiken voor klachten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Geef klachten altijd een eigen route naar een mens. Een bot kan een klacht netjes noteren en bevestigen, maar het oplossen hoort bij een medewerker."
+      }
+    }
+  ]
+}
+</script>
+
+<h2 class="mt-5 mb-3 fs-8">Zo begin je</h2>
+
+<p class="fs-5 mb-4">Doe vandaag de scriptcheck van 30 minuten en schrijf op welke van de 6 fouten je tegenkomt. Herschrijf eerst de uitweg, dan de opening, dan de prijsvraag. Wil je zien hoe een chatbot werkt die deze fouten al vermijdt? Start onze <a href="/free-trial" class="text-primary">proefperiode</a> en test hem 14 dagen op je eigen website.</p>
+</div>
+        </div>
+      </div>
+    </div>
+    <div class="row justify-content-center mt-5">
+      <div class="col-lg-10 col-xl-8 mx-auto">
+        <div class="bg-dark p-5 text-center" data-aos="fade-up">
+          <h2 class="text-white fs-8 mb-3">Klaar om te groeien?</h2>
+          <p class="text-white text-opacity-70 mb-4">Ontdek hoe STUDIOLEE jouw bedrijf kan transformeren.</p>
+          <a href="/free-trial" class="btn btn-primary text-dark fw-bold px-5 py-3">Start nu</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="container"><div class="row justify-content-center"><div class="col-lg-10 col-xl-8 mx-auto"><p class="lees-ook my-5 px-4 py-3 rounded-3 fs-6 text-dark" style="background-color: rgba(193, 255, 114, 0.18);"><strong class="text-dark">Lees ook:</strong> <a href="/blog/wat-moet-mkb-chatbot-kunnen" class="text-dark fw-semibold">Wat moet een MKB-chatbot kunnen? Een eerlijke functielijst</a> &rarr;</p></div></div></div>
+</div>
+
+<section class="related-articles py-5">
+      <div class="container">
+        <h2 class="mb-4">Gerelateerde artikelen</h2>
+        <div class="row g-4" id="related-articles-grid" data-slug="chatbot-script-fouten-mkb" data-cluster="chatbot">
+          <p class="text-muted">Laden...</p>
+        </div>
+      </div>
+    </section>
+    <script src="/assets/js/related-articles.js"></script>
+    <footer class="footer bg-dark py-5 py-lg-11 py-xl-12">
+    <div class="container">
+      <div class="row">
+        <div class="col-xl-5 mb-8 mb-xl-0">
+          <div class="d-flex flex-column gap-8 pe-xl-5">
+            <a href="/"><img src="/assets/images/logos/logo-badge2.webp" alt="STUDIOLEE" class="img-fluid mb-5" style="max-height: 100px;"></a>
+            <h2 class="mb-0 text-white">Laten we samenwerken</h2>
+            <div class="d-flex flex-column gap-2">
+              <a href="mailto:tim@studiolee.nl" class="link-hover hstack gap-3 text-white fs-5">
+                <iconify-icon icon="lucide:mail" class="fs-7 text-primary"></iconify-icon>
+                tim@studiolee.nl
+              </a>
+              <a href="tel:+3197010223669" class="link-hover hstack gap-3 text-white fs-5">
+                <iconify-icon icon="lucide:phone" class="fs-7 text-primary"></iconify-icon>
+                +31 970 102 23669
+              </a>
+            </div>
+          </div>
+        </div>
+                <div class="col-md-4 col-xl-2 mb-8 mb-xl-0">
+          <p class="mb-3 text-white text-opacity-50 fs-7 fw-bold">Diensten</p>
+          <ul class="footer-menu list-unstyled mb-0 d-flex flex-column gap-2">
+            <li><a class="link-hover fs-5 text-white" href="/ai-marketing-bureau">AI Marketing Bureau</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/seo">SEO</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/linkbuilding">Linkbuilding</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/chatbot">AI Chatbot</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/voice-ai">AI Telefonist</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/social-media">Social Media</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/reviews">Reviews</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/marketing-uitbesteden">Marketing uitbesteden</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/automations">Automatisering</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/crm">CRM</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/herinneringen">Herinneringen</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/website-laten-maken">Website laten maken</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-xl-2 mb-8 mb-xl-0">
+          <ul class="footer-menu list-unstyled mb-0 d-flex flex-column gap-2">
+            <li><a class="link-hover fs-5 text-white" href="/">Home</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/tarieven">Tarieven</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/free-trial">Gratis AI Scan</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/blog">Blog</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/portfolio">Portfolio</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/over-ons">Over ons</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-xl-2 mb-8 mb-xl-0">
+          <ul class="footer-menu list-unstyled mb-0 d-flex flex-column gap-2">
+            <li><a class="link-hover fs-5 text-white" href="/algemene-voorwaarden">Algemene Voorwaarden</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/privacy">Privacy Policy</a></li>
+            <li><a class="link-hover fs-5 text-white" href="/legal">Bedrijfsgegevens</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-xl-3 mb-8 mb-xl-0">
+          <p class="mb-0 text-white text-opacity-70 text-md-end">&copy; 2026 STUDIOLEE</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="/assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/libs/jquery/dist/jquery.min.js"></script>
+  <script src="/assets/libs/aos-master/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>
+  <script src="/assets/js/custom.js"></script>
+<div data-widget-id="69c4ef18d9121c5778d93245" style="display:none"></div>
+<script src="/assets/js/cookie-banner.js" defer></script>
+</body>
+</html>

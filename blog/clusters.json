@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "slug": "chatbot-script-fouten-mkb",
+      "title": "Chatbot-script: 6 fouten in MKB-gesprekken",
+      "date": "2026-12-02",
+      "cluster": "chatbot",
+      "image": "/assets/images/blog/chatbot-script-fouten-mkb.jpg"
+    },
+    {
       "slug": "vindbaar-in-perplexity-gemini-copilot-mkb",
       "title": "Vindbaar in Perplexity, Gemini en Copilot: zo doe je dat als MKB",
       "date": "2026-11-30",
