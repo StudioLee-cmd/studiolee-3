@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.studiolee.nl/</loc>
-    <lastmod>2026-12-09T03:04:25+00:00</lastmod>
+    <lastmod>2026-12-16T04:10:57+00:00</lastmod>
     <priority>1.0</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://www.studiolee.nl/blog</loc>
-    <lastmod>2026-12-09T03:04:25+00:00</lastmod>
+    <lastmod>2026-12-16T04:10:57+00:00</lastmod>
     <priority>0.9</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -1197,6 +1197,18 @@
   <url>
     <loc>https://www.studiolee.nl/blog/huisstijl-handboek-mkb-8-paginas</loc>
     <lastmod>2026-12-09T03:04:25+00:00</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.studiolee.nl/blog/ai-content-merkstem-bewaken-mkb</loc>
+    <lastmod>2026-12-16T04:09:26+00:00</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.studiolee.nl/blog/google-reviews-op-website-tonen</loc>
+    <lastmod>2026-12-16T04:10:57+00:00</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
