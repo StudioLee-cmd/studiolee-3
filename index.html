@@ -558,8 +558,37 @@
                 <div class="portfolio-details d-flex flex-column gap-3"><h3 class="mb-0">FietsenAI</h3><div class="hstack gap-2"><span class="badge text-dark border">SEO</span><span class="badge text-dark border">AI Chatbot</span></div></div>
               </div>
             </div>
-            <div class="item"><div class="portfolio d-flex flex-column gap-6"><div class="portfolio-img position-relative overflow-hidden"><a href="https://www.loodgieterai.nl" target="_blank" rel="noopener"><img src="/assets/images/labels/loodgieterai.webp" alt="LoodgieterAI" class="img-fluid" loading="lazy"></a></div><div class="portfolio-details"><h3 class="mb-0">LoodgieterAI</h3></div></div></div>
-            <div class="item"><div class="portfolio d-flex flex-column gap-6"><div class="portfolio-img position-relative overflow-hidden"><a href="https://www.salonsmart.nl" target="_blank" rel="noopener"><img src="/assets/images/labels/salonsmart.webp" alt="SalonSmart" class="img-fluid" loading="lazy"></a></div><div class="portfolio-details"><h3 class="mb-0">SalonSmart</h3></div></div></div>
+            <div class="item">
+              <div class="portfolio d-flex flex-column gap-6">
+                <div class="portfolio-img position-relative overflow-hidden" onmouseenter="var v=this.querySelector('video');if(v){v.style.opacity=1;v.play()}" onmouseleave="var v=this.querySelector('video');if(v){v.style.opacity=0;v.pause();v.currentTime=0}">
+                  <img src="/assets/images/labels/loodgieterai.webp" alt="LoodgieterAI" class="img-fluid" loading="lazy">
+                  <video muted loop preload="none" src="/assets/video/loodgieterai.mp4"></video>
+                  <div class="portfolio-overlay">
+                    <a href="https://www.loodgieterai.nl" target="_blank"
+                      class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                      <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-details d-flex flex-column gap-3">
+                  <h3 class="mb-0">LoodgieterAI</h3>
+                  <div class="hstack gap-2">
+                    <span class="badge text-dark border">AI Chatbot</span>
+                    <span class="badge text-dark border">Lead Generation</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="portfolio d-flex flex-column gap-6">
+                <div class="portfolio-img position-relative overflow-hidden" onmouseenter="var v=this.querySelector('video');if(v){v.style.opacity=1;v.play()}" onmouseleave="var v=this.querySelector('video');if(v){v.style.opacity=0;v.pause();v.currentTime=0}">
+                  <img src="/assets/images/labels/salonsmart.webp" alt="SalonSmart" class="img-fluid" loading="lazy">
+                  <video muted loop preload="none" src="/assets/video/salonsmart.mp4"></video>
+                  <div class="portfolio-overlay"><a href="https://www.salonsmart.nl"  target="_blank" class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center"><iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon></a></div>
+                </div>
+                <div class="portfolio-details d-flex flex-column gap-3"><h3 class="mb-0">SalonSmart</h3><div class="hstack gap-2"><span class="badge text-dark border">Niche Website</span><span class="badge text-dark border">Review Management</span></div></div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
