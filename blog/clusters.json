@@ -1,6 +1,41 @@
 {
   "posts": [
     {
+      "slug": "google-reviews-op-website-tonen",
+      "title": "Google reviews op je website tonen: 4 manieren",
+      "date": "2026-12-16",
+      "cluster": "reviews",
+      "image": "/assets/images/blog/google-reviews-op-website-tonen.jpg"
+    },
+    {
+      "slug": "ai-content-merkstem-bewaken-mkb",
+      "title": "AI-content in je eigen merkstem: 5 guardrails",
+      "date": "2026-12-16",
+      "cluster": "branding",
+      "image": "/assets/images/blog/ai-content-merkstem-bewaken-mkb.jpg"
+    },
+    {
+      "slug": "huisstijl-handboek-mkb-8-paginas",
+      "title": "Huisstijlhandboek MKB: 8 pagina's die tellen",
+      "date": "2026-12-09",
+      "cluster": "branding",
+      "image": "/assets/images/blog/huisstijl-handboek-mkb-8-paginas.jpg"
+    },
+    {
+      "slug": "google-review-laten-verwijderen-mkb",
+      "title": "Google review laten verwijderen: wanneer het lukt en wanneer niet",
+      "date": "2026-12-07",
+      "cluster": "reviews",
+      "image": "/assets/images/blog/google-review-laten-verwijderen-mkb.jpg"
+    },
+    {
+      "slug": "chatbot-script-fouten-mkb",
+      "title": "Chatbot-script: 6 fouten in MKB-gesprekken",
+      "date": "2026-12-02",
+      "cluster": "chatbot",
+      "image": "/assets/images/blog/chatbot-script-fouten-mkb.jpg"
+    },
+    {
       "slug": "vindbaar-in-perplexity-gemini-copilot-mkb",
       "title": "Vindbaar in Perplexity, Gemini en Copilot: zo doe je dat als MKB",
       "date": "2026-11-30",
@@ -611,7 +646,7 @@
     },
     {
       "slug": "linkbuilding-mkb-uitleg-strategie",
-      "title": "Linkbuilding voor het MKB: wat het is en waarom je het niet zelf hoeft te doen",
+      "title": "Linkbuilding voor het MKB: wat het is en wie het doet",
       "date": "2026-04-18",
       "cluster": "linkbuilding",
       "image": "/assets/images/blog/linkbuilding-mkb-uitleg-strategie.jpg"
@@ -828,10 +863,10 @@
     },
     {
       "slug": "crm-mkb-klantbeheer",
-      "title": "Een CRM voor het MKB",
+      "title": "Een CRM voor het MKB: wat het doet en hoe je begint",
       "date": "2026-03-24",
       "cluster": "crm",
-      "image": "/assets/images/blog/crm-mkb-klantbeheer.png"
+      "image": "/assets/images/blog/crm-mkb-klantbeheer.jpg"
     },
     {
       "slug": "workflows-automatiseren-mkb",
