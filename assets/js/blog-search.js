@@ -36,14 +36,15 @@
   function esc(s) {
     return String(s || '').replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
   }
+  // A failed load is tried again on the next keystroke, focus or when the browser is back online; a new attempt and a
+  // successful one clear the failure, so a first 503 never leaves the failure message above results that did load.
   function load() {
     if (entries || loading) return;
-    loading = true;
+    loading = true; failed = false;
     fetch('/blog/search-index.json')
       .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
-      .then(function (d) { entries = d; render(); })
-      .catch(function () { failed = true; render(); })
-      .then(function () { loading = false; });
+      .then(function (d) { entries = d; failed = false; loading = false; render(); })
+      .catch(function () { failed = true; loading = false; render(); });
   }
   function render() {
     var q = input.value.trim();
@@ -75,6 +76,7 @@
   input.addEventListener('input', function () { all = false; load(); render(); remember(); });
   input.addEventListener('keydown', function (e) { if (e.key === 'Escape') { input.value = ''; render(); remember(); } });
   box.addEventListener('click', function (e) { if (e.target.closest('.blog-search-more')) { all = true; render(); } });
+  window.addEventListener('online', function () { if (failed) { load(); render(); } });
   var start = new URLSearchParams(window.location.search).get('q');
   if (start) { input.value = start; load(); render(); }
 })();
