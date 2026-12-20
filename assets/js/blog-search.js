@@ -33,6 +33,22 @@
     scored.sort(function (a, b) { return b[0] - a[0] || String(b[1].date).localeCompare(String(a[1].date)); });
     return scored.map(function (x) { return x[1]; });
   }
+  // The data boundary: only a list of entries is an index. Anything else answered with 200 (an object, an error page,
+  // null) is a failed load, retried on the next attempt; an entry without a slug and a title is left out and its other
+  // fields are read as text, so one odd entry never stops the search (review 20-12: {} threw and took the search away).
+  function readEntries(d) {
+    if (!Array.isArray(d)) return null;
+    function text(v) { return typeof v === 'string' ? v : typeof v === 'number' ? String(v) : ''; }
+    function list(v) { return Array.isArray(v) ? v.map(text).filter(Boolean) : (typeof v === 'string' && v ? [v] : []); }
+    var out = [];
+    d.forEach(function (e) {
+      if (!e || typeof e !== 'object') return;
+      var slug = text(e.slug), title = text(e.title);
+      if (!slug || !title) return;
+      out.push({ slug: slug, title: title, excerpt: text(e.excerpt), tags: list(e.tags), headings: list(e.headings), date: text(e.date) });
+    });
+    return out;
+  }
   function esc(s) {
     return String(s || '').replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
   }
@@ -43,7 +59,11 @@
     loading = true; failed = false;
     fetch('/blog/search-index.json')
       .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
-      .then(function (d) { entries = d; failed = false; loading = false; render(); })
+      .then(function (d) {
+        var read = readEntries(d);
+        if (!read) throw new Error('the search index is not a list');
+        entries = read; failed = false; loading = false; render();
+      })
       .catch(function () { failed = true; loading = false; render(); });
   }
   function render() {
