@@ -47,7 +47,8 @@
       if (!slug || !title) return;
       out.push({ slug: slug, title: title, excerpt: text(e.excerpt), tags: list(e.tags), headings: list(e.headings), date: text(e.date) });
     });
-    return out;
+    // [] is a blog without articles; a list with records of which none is usable is a broken index, retried like a failure
+    return d.length && !out.length ? null : out;
   }
   function esc(s) {
     return String(s || '').replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
