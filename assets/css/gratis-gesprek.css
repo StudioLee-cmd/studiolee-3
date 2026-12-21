@@ -16,3 +16,15 @@
 .gesprek-route li { display: flex; gap: 16px; align-items: flex-start; color: rgba(255, 255, 255, .8); font-size: 1.02rem; line-height: 1.45; position: relative; }
 .gesprek-route strong { display: block; color: #fff; font-size: 1.08rem; }
 .gesprek-stap { flex: 0 0 40px; height: 40px; border-radius: 50%; background: var(--bs-primary, #C1FF72); color: #1F2A2E; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+/* A phone shows the e-mail field in its first view: the route moves under the card, the card's two lines under its form. */
+@media (max-width: 991.98px) {
+  .gesprek-hero { padding-top: 96px; }
+  .gesprek-left { display: contents; }
+  .gesprek-left > * { width: 100%; padding-left: calc(var(--bs-gutter-x) * .5); padding-right: calc(var(--bs-gutter-x) * .5); }
+  .gesprek-left > .gesprek-route { order: 3; margin-top: 2.5rem !important; }
+  .gesprek-cardcol { order: 2; margin-top: 1.75rem; }
+  .gesprek-card { display: flex; flex-direction: column; }
+  .gesprek-card > .gesprek-wie { order: 2; }
+  .gesprek-card > .gesprek-wie:first-of-type { margin-top: 1.25rem; }
+  .gesprek-card > .gesprek-wie:last-of-type { margin-bottom: 0 !important; }
+}
