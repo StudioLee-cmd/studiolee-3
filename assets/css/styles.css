@@ -16564,6 +16564,12 @@ textarea.form-control-lg {
   pointer-events: none;
 }
 
+/* The baked-in AI tile sits inside the bottom-left corner of these banners. */
+.banner-ai-label::before {
+  mask-image: linear-gradient(to top, transparent max(7rem, 11vw), #000 max(8rem, 12vw)),
+              linear-gradient(to right, transparent max(22rem, 36vw), #000 max(24rem, 38vw));
+}
+
 .banner-inner-section {
   min-height: 650px;
   background-repeat: no-repeat;
