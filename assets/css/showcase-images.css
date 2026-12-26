@@ -22,3 +22,29 @@
 .service-screen a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 [data-bs-theme="dark"] .service-screen figcaption { color: #f7f8ec; }
 .service-screen .ai-label { position: static; display: block; width: fit-content; margin: .75rem 0 0 auto; }
+
+/* Keep the clay illustration whole above the article heading. */
+.banner-inner-section.blog-illustration {
+  min-height: 0;
+  background-color: var(--bs-dark);
+  display: grid;
+  align-items: center;
+  gap: 0;
+  padding: 0;
+}
+.blog-illustration::before { display: none; }
+.blog-illustration > img { display: block; width: 100%; height: auto; }
+.blog-illustration .container { padding-top: 1.5rem; }
+body:has(.blog-illustration) .header { position: sticky !important; background: var(--bs-dark); padding: .5rem 0; }
+body:has(.blog-illustration) .header .logo { opacity: 1; transform: none; pointer-events: auto; }
+body:has(.blog-illustration) .header .logo img { max-height: 60px !important; }
+@media (min-width: 992px) {
+  .banner-inner-section.blog-illustration {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    padding: 1.5rem 4vw 3rem;
+    gap: 1.5rem;
+  }
+  .blog-illustration > img { border-radius: 1rem; }
+  .blog-illustration .container > div { padding-bottom: 0 !important; }
+  .blog-illustration h1 { font-size: clamp(2rem, 3.25vw, 3.5rem) !important; overflow-wrap: anywhere; text-wrap: balance; }
+}
