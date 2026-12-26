@@ -1,0 +1,20 @@
+
+.niche-tpl-card__viewport .niche-tpl-card__poster--frame,
+.niche-tpl-card:hover .niche-tpl-card__viewport .niche-tpl-card__poster--frame {
+  height: 100%; object-fit: cover; object-position: center; transform: none; transition: none;
+}
+.service-route {
+  display: grid; align-content: center; gap: 1.5rem; min-height: 310px; padding: clamp(1.25rem, 4vw, 2.7rem);
+  margin: 0; border-radius: 1.125rem; color: #f7f8ec; background: #202519;
+}
+.service-route figcaption { font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 650; line-height: 1.08; letter-spacing: -.025em; }
+.service-route ol { display: grid; margin: 0; padding: 0; list-style: none; }
+.service-route li {
+  position: relative; margin-left: .45rem; border-left: 1px solid #aeb47a; padding: 0 0 1.1rem 1.35rem;
+  font-size: clamp(.94rem, 1.7vw, 1.15rem); line-height: 1.35;
+}
+.service-route li:last-child { padding-bottom: 0; border-color: transparent; }
+.service-route li::before {
+  content: ""; position: absolute; top: .36em; left: -.37em; width: .68em; height: .68em;
+  border-radius: 50%; background: #d4ed31;
+}
