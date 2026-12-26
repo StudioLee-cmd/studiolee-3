@@ -1,7 +1,7 @@
 
 .niche-tpl-card__viewport .niche-tpl-card__poster--frame,
 .niche-tpl-card:hover .niche-tpl-card__viewport .niche-tpl-card__poster--frame {
-  height: 100%; object-fit: contain; object-position: center; transform: none; transition: none;
+  height: auto; object-fit: contain; object-position: center; transform: none; transition: none;
 }
 .niche-tpl-card__viewport:has(.niche-tpl-card__poster--frame) {
   height: auto; aspect-ratio: auto; background: #f6f4ef;
