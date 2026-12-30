@@ -47,23 +47,19 @@
     background-position: center;
 }
 [data-cover] [data-plate] img { object-fit: contain; }
-[data-card-layout] { height: auto !important; aspect-ratio: 16 / 9; flex-shrink: 0; }
-[data-card-layout] img { object-fit: contain; transform: none !important; }
-[data-card-layout] + div h2 { display: block; overflow-wrap: anywhere; }
-[data-card-layout="right"], [data-card-layout="last"] { order: 1; }
-[data-card-layout="right"] + div, [data-card-layout="last"] + div { padding-bottom: 1rem; }
-[data-card-layout="left"] + div, [data-card-layout="right"] + div { border-inline-start: .2rem solid var(--secondary, var(--bs-primary)); }
+.blog-card-img { aspect-ratio: 16 / 9; flex-shrink: 0; }
+.blog-card-img img { object-fit: contain; transform: none !important; }
 [data-cover="last"] [data-plate], [data-cover="right"] [data-plate] { order: 1; }
 [data-cover="first"] [data-plate], [data-cover="last"] [data-plate] {
     max-width: 48rem;
     justify-self: center;
 }
-[data-cover] h1 { text-wrap: balance; overflow-wrap: anywhere; hyphens: none; }
+[data-cover] h1 { text-wrap: balance; overflow-wrap: anywhere; hyphens: auto; }
 [data-cover] [data-heading] { min-width: 0; max-width: 48rem; margin-inline: auto; }
 [data-cover] [data-heading] > div:last-child { padding-bottom: 0; margin-bottom: 0; }
 [data-cover] [data-heading] span { white-space: normal; }
 [data-story] { display: flow-root; overflow-wrap: anywhere; }
-body:has([data-story], [data-card-layout]) header.fixed nav { background: var(--background); }
+body:has([data-story], .blog-card-img) header.fixed nav { background: var(--background); }
 [data-story] .blog-content .article-scroll { margin-bottom: 1.5rem; }
 [data-story] .blog-content .blog-table-scroll { margin-bottom: 1.5rem; }
 [data-story] :is(h2,h3,ul,ol,blockquote,table,pre,.article-scroll,.blog-table-scroll,[data-summary]) {
@@ -83,7 +79,6 @@ body:has([data-story], [data-card-layout]) header.fixed nav { background: var(--
     display: flow-root;
     margin-block: 2rem;
     padding: 1.25rem clamp(1rem, 3vw, 2rem);
-    border-inline-start: .25rem solid var(--secondary, var(--bs-primary));
     background: var(--card-background, var(--bs-tertiary-bg));
     border-radius: .75rem;
 }
@@ -122,6 +117,7 @@ body:has([data-story], [data-card-layout]) header.fixed nav { background: var(--
     [data-story] [data-support="wide"] { margin-inline: -6%; max-width: none; }
 }
 @media (max-width: 959px) {
+    [data-cover] h1 { font-size: clamp(1.625rem, 6.7vw, 1.875rem); }
     [data-cover="left"] [data-plate], [data-cover="right"] [data-plate] { max-width: 34rem; }
     [data-cover="right"] [data-plate] { justify-self: end; }
     [data-story] [data-support="left"] { width: 88%; }
@@ -129,33 +125,15 @@ body:has([data-story], [data-card-layout]) header.fixed nav { background: var(--
     [data-story] .blog-content table { table-layout: fixed; }
     [data-story] .blog-content :is(td,th) { padding: .5rem .3rem; }
     [data-story] .blog-content :is(.article-scroll,.blog-table-scroll) { font-size: 1rem; }
-    [data-story] .blog-content h2 { font-size: 1.65rem; }
-    [data-story] .blog-content h3 { font-size: 1.35rem; }
 }
 @media (hover: none) {
-    .group:hover [data-card-layout] img[src*="-2."] { opacity: 0; }
+    .group:hover .blog-card-img img[src*="-2."] { opacity: 0; }
 }
 
-.banner-section[data-cover] {
-    padding: clamp(9rem, 14vw, 13rem) 0 3rem;
-    min-height: 0;
-    height: auto;
-    background: var(--bs-dark, #1f2a2e);
-    display: block !important;
-}
-.banner-section[data-cover]::before, .banner-section[data-cover]::after { display: none; }
-.banner-section[data-cover] .breadcrumb-nav { margin-bottom: 0 !important; }
-.banner-section[data-cover] .blog-meta-bar { flex-wrap: wrap; row-gap: .5rem; }
-.banner-section[data-cover] h1 { font-size: clamp(2.1rem, 4vw, 3.75rem); line-height: 1.12 !important; }
-@media (min-width: 960px) {
-    .banner-section:is([data-cover="left"], [data-cover="right"]) h1 { font-size: clamp(2rem, 3.35vw, 3.25rem) !important; }
-}
-.banner-section[data-cover] [data-heading] { color: white; }
-.banner-section[data-cover] [data-plate] { border-radius: 1.5rem; }
+.banner-section .breadcrumb-nav li.active { flex: 1 1 0; min-width: 0; overflow-wrap: anywhere; }
 .blog-detail[data-story] [data-summary] { background: var(--bs-light); }
 .blog-detail[data-story] blockquote {
     padding: 1.25rem 1.5rem;
-    border-left: .25rem solid var(--bs-primary);
     background: var(--bs-light);
 }
 .blog-detail[data-story] blockquote p { margin-bottom: 0 !important; }
@@ -163,8 +141,6 @@ body:has([data-story], [data-card-layout]) header.fixed nav { background: var(--
 .blog-detail[data-story] .table { table-layout: fixed; }
 .blog-detail[data-story] :is(th,td) { min-width: 0; overflow-wrap: anywhere; }
 @media (max-width: 600px) {
-    .banner-section[data-cover] { padding-top: 8rem; }
-    .banner-section[data-cover] .blog-meta-bar { font-size: .85rem; }
     .blog-detail[data-story] .table { table-layout: auto; min-width: 32rem; }
     .blog-detail[data-story] .bg-dark.p-5 { padding: 1.5rem !important; }
 }
@@ -267,9 +243,8 @@ body:has([data-story], [data-card-layout]) header.fixed nav { background: var(--
   </header>
 
   <div class="page-wrapper overflow-hidden">
-<section class="banner-section banner-inner-section position-relative overflow-hidden d-flex align-items-end" data-cover="left"><span data-ai-beeld style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Achtergrondbeeld (AI-beeld)</span>
-  <div class="container"><div data-cover="left"><div data-plate style="background-image: url(/assets/images/blog/sea-of-seo-eerste-marketingbudget-mkb.jpg)"></div>
-<div data-heading><div class="d-flex flex-column gap-4 pb-5 pb-xl-10 position-relative z-1">
+<section class="banner-section banner-inner-section position-relative overflow-hidden d-flex align-items-end" style="background-image: url(/assets/images/blog/sea-of-seo-eerste-marketingbudget-mkb.jpg); background-position: left bottom; padding-top: 176px; padding-bottom: max(3rem, 8vw); background-size: cover;"><span data-ai-beeld style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Achtergrondbeeld (AI-beeld)</span>
+  <div class="container"><div class="d-flex flex-column gap-4 pb-5 pb-xl-10 position-relative z-1">
       <nav aria-label="Breadcrumb" class="breadcrumb-nav mb-4">
         <ol>
           <li><a href="/">Home</a></li>
@@ -280,16 +255,14 @@ body:has([data-story], [data-card-layout]) header.fixed nav { background: var(--
       <div class="blog-meta-bar">
         <a href="/blog/author/tim-van-der-lee">Tim van der Lee</a>
         <span class="separator"></span>
-        <span><span class="date-label">Geschreven:</span> 28 december 2026</span>
-        <span class="separator"></span>
-        <span><span class="date-label">Bijgewerkt:</span> 28 december 2026</span>
+        <span data-written>28 december 2026</span>
       </div>
       <div>
         <h1 class="mb-0 fs-15 text-white lh-1">SEA of SEO: waar je eerste €1.000 marketingbudget heen gaat</h1>
       </div>
     </div>
   </div>
-</div></div></section>
+</section>
 <section class="blog-detail py-4 py-lg-5" data-story="left" data-summary="first" data-table="wide" data-quote="wide" data-related="after">
   <div class="container">
     <div class="d-flex flex-column gap-4">
