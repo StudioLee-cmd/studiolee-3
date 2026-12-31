@@ -178,7 +178,8 @@
         }
         var html = '';
         related.forEach(function(p) {
-          var imgHtml = p.image ? '<img src="' + p.image + '" alt="' + p.title + '" style="height:180px;object-fit:cover;width:100%;" loading="lazy">' : '';
+          var line = p.ai ? 'ai-beeld-verder-' + p.slug : '';
+          var imgHtml = p.image ? '<span class="d-block position-relative"><img src="' + p.image + '" alt="' + p.title + '"' + (line ? ' aria-describedby="' + line + '"' : '') + ' style="height:180px;object-fit:cover;width:100%;" loading="lazy">' + (line ? '<span id="' + line + '" class="ai-label" data-nosnippet>Gemaakt met AI</span>' : '') + '</span>' : '';
           html += '<div class="col-md-4"><a href="/blog/' + p.slug + '" class="text-decoration-none"><div class="card bg-dark border-0 rounded-3 h-100 overflow-hidden">' + imgHtml + '<div class="card-body p-4"><h3 class="text-white fs-5 mb-2">' + p.title + '</h3><p class="text-white text-opacity-50 mb-0 fs-6">Lees meer →</p></div></div></a></div>';
         });
         el.innerHTML = html;

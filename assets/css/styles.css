@@ -17550,3 +17550,46 @@ section::after {
 @media (prefers-reduced-motion: reduce) {
   .sl-reveal { animation: none; }
 }
+
+/* Northstar: the AI label, page text on a picture (clusters/media/ai-label-rule.md) */
+.ai-label {
+  position: absolute; right: 8px; bottom: 8px; left: auto; top: auto; z-index: 20;
+  display: block; width: auto; margin: 0; padding: 2px 7px; border-radius: 4px;
+  background: rgba(16, 16, 18, 0.72); color: #fff; opacity: 1;
+  font-size: 11px; font-weight: 500; font-style: normal; line-height: 1.45; letter-spacing: 0; text-transform: none; text-align: left;
+  white-space: nowrap; pointer-events: none;
+}
+.ai-label--below {
+  position: static; padding: 0; background: none; color: inherit; white-space: normal;
+}
+.ai-picture { position: relative; display: block; width: fit-content; max-width: 100%; }
+.ai-picture > img { margin: 0 !important; }
+.portfolio > .ai-label--below { margin: -16px 0; }
+/* end AI label */
+
+/* Blog pictures */
+@media (hover: none) {
+    .blog-card-dark:hover .blog-card-img-primary { opacity: 1; }
+    .blog-card-dark:hover .blog-card-img-secondary { opacity: 0; }
+}
+@media (max-width: 767.98px) {
+    .blog-detail h1 { font-size: min(9vw, 3.5rem) !important; word-spacing: .06em; overflow-wrap: anywhere; }
+    .banner-section[aria-describedby="ai-beeld-blog-banner"] h1 {
+        font-size: clamp(2.5rem, 13vw, 3.75rem) !important;
+        text-wrap: balance;
+    }
+    .banner-section[aria-describedby="ai-beeld-blog-banner"] h1 + a[href="javascript:void(0)"] {
+        display: none;
+    }
+    .banner-section[style*="/assets/images/blog/"] {
+        background-color: var(--bs-dark, #1f2a2e);
+        background-size: 100% auto !important;
+        background-position: center 7rem !important;
+        /* Keep the links below the full phone picture, overriding the inline desktop clearance. */
+        padding-top: calc(7rem + 56.25vw + 1.5rem) !important;
+        min-height: 0;
+    }
+    .banner-section[style*="/assets/images/blog/"]::before { display: none; }
+    .banner-section[style*="/assets/images/blog/"] .blog-meta-bar { flex-wrap: wrap; }
+}
+/* End blog pictures */
