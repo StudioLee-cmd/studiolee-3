@@ -17572,6 +17572,12 @@ section::after {
     .blog-card-dark:hover .blog-card-img-primary { opacity: 1; }
     .blog-card-dark:hover .blog-card-img-secondary { opacity: 0; }
 }
+.banner-section[style*="/assets/images/blog/"] {
+    background-color: var(--bs-dark, #1f2a2e);
+    background-size: 100% auto !important;
+    /* Reserve the 1376 by 768 picture below the fixed menu, including its corner mark. */
+    min-height: calc(6rem + 100vw * 768 / 1376);
+}
 @media (max-width: 767.98px) {
     .blog-detail h1 { font-size: min(9vw, 3.5rem) !important; word-spacing: .06em; overflow-wrap: anywhere; }
     .banner-section[aria-describedby="ai-beeld-blog-banner"] h1 {
@@ -17582,8 +17588,6 @@ section::after {
         display: none;
     }
     .banner-section[style*="/assets/images/blog/"] {
-        background-color: var(--bs-dark, #1f2a2e);
-        background-size: 100% auto !important;
         background-position: center 7rem !important;
         /* Keep the links below the full phone picture, overriding the inline desktop clearance. */
         padding-top: calc(7rem + 56.25vw + 1.5rem) !important;
